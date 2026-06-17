@@ -1,14 +1,14 @@
 # Linux Instrument Cluster Simulation
 
 ## Overview
-This project simulates a Linux-based vehicle instrument cluster using the C programming language.
+This project simulates a Linux-based automotive instrument cluster using the C programming language. It demonstrates dashboard functionalities such as speed display, sensor monitoring, and state management.
 
 ## Features
 - Speedometer simulation
-- Fuel level display
-- Indicator status
-- Dashboard interface
+- Dashboard display
+- Sensor monitoring
 - State machine implementation
+- Modular C programming
 
 ## Technologies Used
 - C
@@ -24,5 +24,8 @@ This project simulates a Linux-based vehicle instrument cluster using the C prog
 - state_machine.h
 - Makefile
 
-## Author
-Sanjay
+## How to Run
+
+```bash
+make
+./cluster
