@@ -1,0 +1,5 @@
+Speed=70
+RPM=2500
+Fuel=40
+Temp=90
+Ignition=1
